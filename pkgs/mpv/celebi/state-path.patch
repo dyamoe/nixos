@@ -1,0 +1,16 @@
+--- a/celebi.lua
++++ b/celebi.lua
+@@ -140,12 +140,7 @@
+     if save_cooldown then return end
+
+     if not init then
+-        state_path, found = debug.getinfo(1, "S").source:gsub("^@", ""):gsub("([\\/])scripts[\\/][^\\/]+%.lua$", "%1")
+-        if found > 0 then
+-            state_path = state_path .. "celebi.txt"
+-        else
+-            state_path = mp.command_native({"expand-path", "~~/celebi.txt"})
+-        end
++        state_path = mp.command_native({"expand-path", "~~state/celebi.txt"})
+         read_options(state, "celebi", state_path)
+         for property, enabled in pairs(options) do
+             if enabled and state[property] ~= nil and not mp.get_property_bool("option-info/"..property.."/set-from-commandline", false) then

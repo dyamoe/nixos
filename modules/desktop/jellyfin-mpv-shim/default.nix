@@ -61,7 +61,10 @@ in {
 
         (add-pkg-deps [
           (pkgs.mpv.override {
-            scripts = [pkgs.mpvScripts.mfpbar];
+            scripts = with pkgs.mpvScripts; [
+              mfpbar
+              celebi
+            ];
           })
         ])
 

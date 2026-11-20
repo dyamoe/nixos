@@ -2,6 +2,7 @@
   mpv = pkgs.mpv.override {
     scripts = with pkgs.mpvScripts; [
       mfpbar
+      celebi
       thumbfast
       thumbyt
       sponsorblock-minimal

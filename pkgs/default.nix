@@ -5,6 +5,7 @@ in {
   packages.${system} = with pkgs; {
     mpv-mfpbar = mpvScripts.callPackage ./mpv/mfpbar.nix {};
     mpv-thumbyt = mpvScripts.callPackage ./mpv/thumbyt.nix {};
+    mpv-celebi = mpvScripts.callPackage ./mpv/celebi {};
     apple-color-emoji = callPackage ./apple-color-emoji.nix {};
     coolerdash = callPackage ./coolerdash.nix {};
     vds = callPackage ./vds.nix {};
@@ -14,6 +15,7 @@ in {
     mpvScripts = prev.mpvScripts.overrideScope (mfinal: _mprev: {
       mfpbar = mfinal.callPackage ./mpv/mfpbar.nix {};
       thumbyt = mfinal.callPackage ./mpv/thumbyt.nix {};
+      celebi = mfinal.callPackage ./mpv/celebi {};
     });
     apple-color-emoji = final.callPackage ./apple-color-emoji.nix {};
     coolerdash = final.callPackage ./coolerdash.nix {};
