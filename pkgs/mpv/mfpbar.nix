@@ -4,7 +4,7 @@
 }:
 buildLua {
   pname = "mfpbar";
-  version = "unstable-2026-09-11";
+  version = "unstable-2026-08-02";
 
   scriptPath = "mfpbar/mfpbar.lua";
   src = fetchFromCodeberg {

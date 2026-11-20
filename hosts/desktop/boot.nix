@@ -8,7 +8,7 @@
   });
 
   it87 = linuxPackages.it87.overrideAttrs (old: rec {
-    version = "unstable-2026-10-07";
+    version = "unstable-2026-10-02";
     name = "${old.pname}-${version}-${linuxPackages.kernel.version}";
     src = pkgs.fetchFromGitHub {
       owner = "frankcrawford";

@@ -1,6 +1,6 @@
 {prev, ...}: {
   depotdownloader = prev.depotdownloader.overrideAttrs (old: {
-    version = "unstable-2026-10-09";
+    version = "unstable-2026-09-01";
     src = prev.fetchFromGitHub {
       owner = "oureveryday";
       repo = "DepotDownloaderMod";

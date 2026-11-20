@@ -7,7 +7,7 @@
 }:
 buildLua {
   pname = "thumbyt";
-  version = "unstable-2026-09-11";
+  version = "unstable-2026-08-02";
 
   scriptPath = "thumbyt/thumbyt.lua";
   src = fetchFromCodeberg {
