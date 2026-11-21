@@ -24,6 +24,11 @@ run = "open --interactive"
 desc = "Open selected files interactively"
 
 [[mgr.prepend_keymap]]
+on = ["c", "i"]
+run = 'shell -- wl-copy --type "$(file -b --mime-type %h)" < %h'
+desc = "Copy image content to clipboard"
+
+[[mgr.prepend_keymap]]
 on = "M"
 run = "plugin mount"
 desc = "Mount"
