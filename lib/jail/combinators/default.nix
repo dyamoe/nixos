@@ -15,6 +15,7 @@
   ./tray.nix
   ./unsafe-dev-bind.nix
   ./unsafe-dev.nix
+  ./wl-clipboard.nix
   ./xdg-desktop-portal.nix
   ./xdg-open.nix
 ]

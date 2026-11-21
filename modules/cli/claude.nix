@@ -7,6 +7,7 @@
       with combinators; [
         network
         editor
+        wl-clipboard
 
         # nix:
         (add-pkg-deps [pkgs.nix])

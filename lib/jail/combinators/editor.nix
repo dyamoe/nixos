@@ -8,6 +8,8 @@ with combinators; {
     (add-pkg-deps (with pkgs; [git delta]))
     (readonly (noescape "~/.config/git"))
 
+    wl-clipboard
+
     (add-pkg-deps [pkgs.neovim])
     (set-env "EDITOR" "nvim")
     (readonly (noescape "~/.config/nvim"))
