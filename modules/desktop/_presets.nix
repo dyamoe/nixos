@@ -28,6 +28,7 @@
 
     ./dconf.nix
     ./default.nix
+    ./flatpak.nix
     ./fonts.nix
     ./icons.nix
     ./lxqt-polkit.nix
