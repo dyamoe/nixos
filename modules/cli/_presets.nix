@@ -1,7 +1,6 @@
 {
   default = [
     ./bat
-    ./direnv
     ./fish
     ./git
     ./lazygit
@@ -12,6 +11,7 @@
     ./yazi
 
     ./default.nix
+    ./direnv.nix
     ./claude.nix
     ./fzf.nix
     ./zoxide.nix

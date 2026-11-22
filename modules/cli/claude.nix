@@ -22,7 +22,6 @@
         (wrap-entry (entry: ''
           direnv exec . ${entry}
         ''))
-        (readonly (noescape "~/.config/direnv"))
         (mkdir-readonly (noescape "~/.local/share/direnv"))
 
         # claude/mcp:
