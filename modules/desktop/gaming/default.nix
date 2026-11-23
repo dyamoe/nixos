@@ -9,5 +9,6 @@
   environment.systemPackages = with pkgs; [
     goverlay
     protonplus
+    protontricks
   ];
 }
