@@ -111,9 +111,11 @@ in {
 
   config = {
     environment.systemPackages =
-      [
-        pkgs.bubblewrap # for man pages and tricks
-      ]
+      (with pkgs; [
+        # for man pages and tricks:
+        s6
+        bubblewrap
+      ])
       ++ (enabledJails
         |> mapAttrsToList (
           jailName: jailCfg:
@@ -150,9 +152,12 @@ in {
           enable = true;
           wantedBy = ["graphical-session.target"];
           path = ["/run/current-system/sw"];
+          environment.TERM = "";
           serviceConfig = {
             Type = "exec";
             StandardInput = "socket";
+            StandardOutput = "journal";
+            StandardError = "journal";
             ExecStart = getExe (jailRx jailName jailCfg);
             Restart = "on-failure";
             RestartSec = 1;
