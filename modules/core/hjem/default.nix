@@ -25,7 +25,7 @@ in {
       config.my.hjem
       ({config, ...}: {
         files = {
-          ".bash_profile".source = config.environment.loadEnv;
+          ".profile".source = config.environment.loadEnv;
         };
       })
     ];
