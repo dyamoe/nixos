@@ -13,7 +13,10 @@ in {
   devShells.${system}.default = pkgs.mkShell {
     packages =
       gitHooks.enabledPackages
-      ++ [tack];
+      ++ (with pkgs; [
+        bashInteractive
+        tack
+      ]);
     shellHook =
       # bash
       ''
