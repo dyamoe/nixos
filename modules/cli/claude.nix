@@ -25,7 +25,7 @@
         (mkdir-readonly (noescape "~/.local/share/direnv"))
 
         # claude/mcp:
-        (add-pkg-deps [pkgs.claude-code pkgs.codegraph])
+        (add-pkg-deps (with pkgs; [claude-code codegraph]))
         (set-env "CLAUDE_CONFIG_DIR" (noescape "~/.config/claude"))
         (mkdir-readwrite (noescape "~/.config/claude"))
         (mkdir-readwrite (noescape "~/.config/anthropic"))
@@ -46,6 +46,7 @@
           gnused
           jq
           procps
+          python3
           ripgrep
           tree
           which
@@ -54,6 +55,7 @@
         (add-pkg-deps [pkgs.kubectl])
         (set-env-path readonly "KUBECONFIG" (noescape "~/.config/kube/claude.yaml"))
         (fwd-env "KUBECACHEDIR")
+        (mkdir-readonly (noescape "~/.local/share/minikube"))
 
         (fwd-env-path mkdir-readwrite "RUSTUP_HOME")
         (fwd-env-path mkdir-readwrite "CARGO_HOME")
