@@ -103,7 +103,7 @@ fetch_manifest_files() {
         return
     fi
 
-    token=$(rbw get HubcapDB) || die "Could not read HubcapDB token from rbw."
+    token=$(rbw get hubcap) || die "Could not read HubcapDB token from rbw."
 
     mkdir -p "$DEPOT_DIR"
     warn "Fetching manifests..."

@@ -26,6 +26,7 @@
     ./yt-dlp
     ./zathura
 
+    ./bitwarden.nix
     ./dconf.nix
     ./default.nix
     ./flatpak.nix
