@@ -1,8 +1,8 @@
 # vim:ft=gitconfig
 
 [user]
-  email = narek.navoyan.05@gmail.com
-  name = navoyan
+  name = dyamo
+  email = contact@dya.moe
 
 [alias]
   delta = "-c core.pager=delta diff"
