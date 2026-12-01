@@ -14,9 +14,9 @@
 
         (mkdir-readwrite (noescape "~/.local/share/TelegramDesktop"))
 
-        (mkdir-readonly (noescape "~/Downloads"))
-        (mkdir-readonly (noescape "~/Pictures"))
-        (mkdir-readonly (noescape "~/Documents"))
+        (mkdir-readwrite (noescape "~/Downloads"))
+        (mkdir-readwrite (noescape "~/Pictures"))
+        (mkdir-readwrite (noescape "~/Documents"))
       ];
   };
 }
