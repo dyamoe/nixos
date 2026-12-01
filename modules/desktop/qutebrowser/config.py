@@ -18,8 +18,13 @@ c.qt.force_software_rendering = "none"
 
 c.content.site_specific_quirks.skip = ["ua-google"]
 
+default_search_url = (
+    "https://www.startpage.com/sp/search?segment=startpage.apex.desktop"
+)
+
 c.url.searchengines = {
-    "DEFAULT": "https://google.com/search?q={}",
+    "DEFAULT": default_search_url + "&q={}",
+    ":s": "https://www.startpage.com/sp/search?segment=startpage.apex.desktop&q={}",
     ":g": "https://google.com/search?q={}",
     ":d": "https://www.deepl.com/en/translator#en/ru/{}",
     ":dd": "https://duckduckgo.com/?ia=web&q={}",
@@ -30,8 +35,8 @@ c.url.searchengines = {
     ":ghc": "https://github.com/search?q={}&type=code",
     ":yt": "https://www.youtube.com/results?search_query={}",
 }
-c.url.start_pages = ["https://google.com"]
-c.url.default_page = "https://google.com"
+c.url.start_pages = [default_search_url]
+c.url.default_page = default_search_url
 
 c.spellcheck.languages = ["en-US", "ru-RU"]
 
