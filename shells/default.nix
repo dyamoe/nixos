@@ -4,10 +4,8 @@
   pkgs = nixpkgs.legacyPackages.${system};
   inherit (pkgs) lib;
 
-  tack = inputs.tack.packages.${system}.default;
-
   gitHooks = import ./git-hooks {
-    inherit inputs pkgs lib tack;
+    inherit inputs pkgs lib;
   };
 in {
   devShells.${system}.default = pkgs.mkShell {

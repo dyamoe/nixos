@@ -10,8 +10,7 @@
     "nur": "github:nix-community/NUR",
     "sls-steam": "github:AceSLS/SLSsteam",
     "sofka": "github:nklmilojevic/sofka",
-    "spicetify-nix": "github:Gerg-L/spicetify-nix",
-    "tack": "github:manic-systems/tack"
+    "spicetify-nix": "github:Gerg-L/spicetify-nix"
   },
   "flake-compat": {
     "type": "github",
@@ -120,13 +119,5 @@
     "rev": "181d8fa5f5f211258d7916247f4626d8eeba8f23",
     "narHash": "sha256-KNbPtcMDJKdjbJEq6fhjt16VmjnCv4eygDoLgVNz3AI=",
     "lastModified": 1796120459
-  },
-  "tack": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "tack",
-    "rev": "cf30607239a0d731da1dae82926d39bc5d210c60",
-    "narHash": "sha256-X7VJW0G+I2L3glAcbgDkzPgXSOMZ2KXo1Rdnm/w3ETk=",
-    "lastModified": 1796066984
   }
 }

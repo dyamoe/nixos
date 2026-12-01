@@ -2,7 +2,6 @@
   inputs,
   pkgs,
   lib,
-  tack,
   ...
 }: let
   inherit
@@ -83,8 +82,8 @@ in
       deadnix.enable = true;
       tack-init-resolver = {
         enable = true;
-        package = tack;
-        entry = "${getExe tack} init --resolver";
+        package = pkgs.tack;
+        entry = "${getExe pkgs.tack} init --resolver";
         types = ["nix"];
         pass_filenames = false;
       };
