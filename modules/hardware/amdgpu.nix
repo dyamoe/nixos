@@ -10,7 +10,5 @@
     plugins.coolerdash.enable = true;
   };
 
-  environment.systemPackages = with pkgs; [
-    nvtopPackages.amd
-  ];
+  environment.systemPackages = [pkgs.nvtop];
 }
