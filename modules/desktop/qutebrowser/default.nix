@@ -15,6 +15,10 @@
       url = "https://update.greasyfork.org/scripts/471062/1621848/YouTube%20Shorts%20Blocker.user.js";
       hash = "sha256-OLJVeAi2qLwWtaHTExbjxKbREGN3O/mTT7jdsgHuWcQ=";
     };
+    startpageQueryTitle = pkgs.fetchurl {
+      url = "https://update.greasyfork.org/scripts/424498/918392/Startpagecom%20search%20result%20on%20page%20title.user.js";
+      hash = "sha256-rgyij1y+FWXN0M/lLrmaR1zkkqkH0G6h4Kx+xpSKVGA=";
+    };
   };
 in {
   nixpkgs.overlays = [flake.overlays.qutebrowser];
@@ -35,10 +39,11 @@ in {
         notifications
         editor
 
-        (add-pkg-deps [
-          thirdPartyScripts.ytAdsBypass
-          thirdPartyScripts.ytShortsBlocker
-        ])
+        (add-pkg-deps (with thirdPartyScripts; [
+          startpageQueryTitle
+          ytAdsBypass
+          ytShortsBlocker
+        ]))
 
         (dbus {
           own = [
@@ -90,6 +95,7 @@ in {
   my.hjem.xdg.data.files = {
     "qutebrowser/greasemonkey/yt_ads_bypass.js".source = thirdPartyScripts.ytAdsBypass;
     "qutebrowser/greasemonkey/yt_shorts_blocker.js".source = thirdPartyScripts.ytShortsBlocker;
+    "qutebrowser/greasemonkey/startpage_query_title.js".source = thirdPartyScripts.startpageQueryTitle;
   };
 
   my.hjem.xdg.mime-apps = {
