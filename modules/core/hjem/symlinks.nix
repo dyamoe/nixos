@@ -19,6 +19,7 @@
     ;
 
   xdgDirs = ["config" "data" "cache" "state"];
+  targetDirs = xdgDirs ++ ["home"];
 
   baseRelType = types.submodule {
     options = {
@@ -34,7 +35,7 @@
   cfg = config.my.outOfStoreSymlinks;
 in {
   options = {
-    my.outOfStoreSymlinks = genAttrs xdgDirs (_:
+    my.outOfStoreSymlinks = genAttrs targetDirs (_:
       mkOption {
         type = with types;
           attrsOf (oneOf [
@@ -47,33 +48,36 @@ in {
 
   config.my.hjem = {config, ...}: let
     symlinkSourceBase = "${config.directory}/nixos/modules";
+
+    mkFiles = symlinks:
+      symlinks
+      |> concatMapAttrs (
+        targetBase: source:
+          if isString source
+          then {
+            ${targetBase} = {
+              source = "${symlinkSourceBase}/${source}";
+            };
+          }
+          else
+            source
+            |> map (
+              file: let
+                normalize = path: concatStringsSep "/" (subpath.components path);
+                target = normalize "${targetBase}/${file.rel}";
+                source = normalize "${file.base}/${file.rel}";
+              in {
+                "${target}" = {
+                  source = "${symlinkSourceBase}/${source}";
+                };
+              }
+            )
+            |> mergeAttrsList
+      );
   in {
+    files = mkFiles cfg.home;
     xdg = genAttrs xdgDirs (xdgDir: {
-      files =
-        cfg.${xdgDir}
-        |> concatMapAttrs (
-          targetBase: source:
-            if isString source
-            then {
-              ${targetBase} = {
-                source = "${symlinkSourceBase}/${source}";
-              };
-            }
-            else
-              source
-              |> map (
-                file: let
-                  normalize = path: concatStringsSep "/" (subpath.components path);
-                  target = normalize "${targetBase}/${file.rel}";
-                  source = normalize "${file.base}/${file.rel}";
-                in {
-                  "${target}" = {
-                    source = "${symlinkSourceBase}/${source}";
-                  };
-                }
-              )
-              |> mergeAttrsList
-        );
+      files = mkFiles cfg.${xdgDir};
     });
   };
 }
