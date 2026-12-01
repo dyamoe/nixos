@@ -8,6 +8,7 @@
     ./npage
     ./nvim
     ./sofka
+    ./ssh
     ./yazi
 
     ./default.nix

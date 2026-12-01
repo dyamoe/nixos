@@ -1,0 +1,14 @@
+# vim:ft=sshconfig
+
+IdentitiesOnly=yes
+HashKnownHosts=yes
+
+include personal/config
+include work/config
+
+Host github.com codeberg.org
+    User git
+    IdentityFile ~/.ssh/id_ed25519_personal.pub
+
+Host *
+    PreferredAuthentications=publickey
