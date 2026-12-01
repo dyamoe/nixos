@@ -17,4 +17,10 @@
       "grafana.minikube.info"
     ];
   };
+
+  my.hjem = {config, ...}: {
+    environment.sessionVariables = {
+      MINIKUBE_HOME = "${config.xdg.data.directory}/minikube";
+    };
+  };
 }

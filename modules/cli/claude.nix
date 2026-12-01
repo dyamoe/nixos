@@ -55,7 +55,7 @@
         (add-pkg-deps [pkgs.kubectl])
         (set-env-path readonly "KUBECONFIG" (noescape "~/.config/kube/claude.yaml"))
         (fwd-env "KUBECACHEDIR")
-        (mkdir-readonly (noescape "~/.local/share/minikube"))
+        (fwd-env-path mkdir-readonly "MINIKUBE_HOME")
 
         (fwd-env-path mkdir-readwrite "RUSTUP_HOME")
         (fwd-env-path mkdir-readwrite "CARGO_HOME")

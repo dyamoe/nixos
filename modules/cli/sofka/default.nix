@@ -25,6 +25,7 @@
         ]))
         (fwd-env-path readonly "KUBECONFIG")
         (fwd-env-path mkdir-readwrite "KUBECACHEDIR")
+        (fwd-env-path mkdir-readonly "MINIKUBE_HOME")
 
         ## editor
         editor
