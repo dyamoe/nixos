@@ -6,7 +6,7 @@ HashKnownHosts=yes
 include personal/config
 include work/config
 
-Host github.com codeberg.org
+Host github.com codeberg.org gitlab.com
     User git
     IdentityFile ~/.ssh/id_ed25519_personal.pub
 
