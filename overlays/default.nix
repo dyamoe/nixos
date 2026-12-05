@@ -51,5 +51,8 @@ in {
       inputs.sofka.overlays.default
       (mkOverlay [./sofka.nix])
     ];
+    hyprpicker = mkOverlay [
+      ./hyprpicker.nix
+    ];
   };
 }
