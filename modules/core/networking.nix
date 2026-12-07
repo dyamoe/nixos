@@ -1,5 +1,10 @@
 {lib, ...}: let
   inherit (lib.modules) mkForce;
+
+  nameservers = [
+    "9.9.9.9"
+    "149.112.112.112"
+  ];
 in {
   networking.networkmanager = {
     enable = true;
@@ -11,10 +16,7 @@ in {
     nssmdns4 = true;
   };
 
-  networking.nameservers = [
-    "9.9.9.9"
-    "149.112.112.112"
-  ];
+  networking = {inherit nameservers;};
 
   services.resolved = {
     enable = true;
@@ -22,10 +24,7 @@ in {
       DNSSEC = "true";
       Domains = ["~."];
       DNSOverTLS = "true";
-      FallbackDNS = [
-        "9.9.9.9"
-        "149.112.112.112"
-      ];
+      FallbackDNS = nameservers;
     };
   };
 }
