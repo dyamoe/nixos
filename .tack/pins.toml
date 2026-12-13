@@ -5,6 +5,7 @@ flake-compat = "flake-compat"
 
 [shorturls]
 codeberg = "git+https://codeberg.org/{path}"
+tangled = "git+https://tangled.org/{path}"
 
 ## inputs
 
@@ -32,6 +33,9 @@ exclude_follow = ["nixpkgs"]
 
 [inputs.spicetify-nix]
 url = "github:Gerg-L/spicetify-nix"
+
+[inputs.discord-phoenix]
+url = "tangled:neoney.tngl.sh/discord-phoenix-nix"
 
 [inputs.sls-steam]
 url = "github:AceSLS/SLSsteam"

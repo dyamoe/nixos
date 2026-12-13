@@ -1,0 +1,41 @@
+/**
+ * @name tokyonight
+ * @description tokyonight (night variant) palette for discord phoenix
+ * @author dyamo
+ * @version 0.1.0
+ */
+
+:root {
+    --bg-tertiary: #14141b;
+    --bg-secondary: #1a1b26;
+    --bg-primary: #16161e;
+    --bg-elevated: #16161e;
+    --accent-color: #7aa2f7;
+    --text-normal: #c0caf5;
+    --text-muted: #a9b1d6;
+    --ui-border-color: #3b4261;
+
+    /* message hover */
+    --interactive-background-hover: #171822;
+
+    /* selected channel, spotify card, etc (bg_highlight) */
+    --interactive-background-selected: #292d3e;
+    --interactive-background-active: #292d3e;
+    --control-secondary-background-active: #292d3e;
+    --control-secondary-background-hover: #292d3e;
+    --control-secondary-background-default: #1a1b26;
+    --control-icon-only-background-active: #292d3e;
+
+    /* profile popout: spotify/activity card, toolbar, status bubble */
+    --user-profile-activity-toolbar-background: #1a1b26;
+    --user-profile-toolbar-background: #1a1b26;
+    --user-profile-overlay-background: #1a1b26;
+    --user-profile-overlay-background-hover: #292d3e;
+    --user-profile-background-hover: #292d3e;
+    --custom-status-bubble-bg: #1a1b26;
+
+    /* scrollbar */
+    --scrollbar-auto-thumb: #32364e;
+    --scrollbar-auto-scrollbar-color-thumb: #32364e;
+    --scrollbar-thin-thumb: #32364e;
+}

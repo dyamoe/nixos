@@ -1,5 +1,6 @@
 {
   "$declared": {
+    "discord-phoenix": "git+https://tangled.org/neoney.tngl.sh/discord-phoenix-nix",
     "git-hooks": "github:cachix/git-hooks.nix",
     "hjem": "github:feel-co/hjem",
     "jail-nix": "git+https://codeberg.org/alexdavid/jail.nix",
@@ -11,6 +12,14 @@
     "sls-steam": "github:AceSLS/SLSsteam",
     "sofka": "github:nklmilojevic/sofka",
     "spicetify-nix": "github:Gerg-L/spicetify-nix"
+  },
+  "discord-phoenix": {
+    "type": "git",
+    "url": "https://tangled.org/neoney.tngl.sh/discord-phoenix-nix",
+    "ref": "HEAD",
+    "rev": "98dfcc04b4215d3d288058eb510c5ffdf03f353b",
+    "narHash": "sha256-UmGePpvbvh/KKQcBWlw3Lb636yZgy2aSk7CBwkEujFA=",
+    "lastModified": 1796892652
   },
   "flake-compat": {
     "type": "github",
@@ -88,9 +97,10 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "NUR",
-    "rev": "19e17c0b87ee9e2f6431a8884ce984c05d981990",
-    "narHash": "sha256-V4jIo5GBpL6aud063eZzkYLGMCt9N3rRvcXXMpJ54A4=",
-    "lastModified": 1796120323
+    "rev": "c1c34cd30435eb4cc55faca2ecc659b52a537dc0",
+    "narHash": "sha256-bcHXp6YMwYF5tD0cO615cpxjLTglZmK0pGCqpeZJL40=",
+    "lastModified": 1796873321,
+    "public": true
   },
   "sls-steam": {
     "type": "github",
