@@ -3,7 +3,10 @@ local map = vim.keymap.set
 
 schedule.later(function()
     vim.pack.add({
-        config.github("jake-stewart/multicursor.nvim"),
+        {
+            src = config.github("jake-stewart/multicursor.nvim"),
+            version = "native",
+        },
     })
 
     local mc = require("multicursor-nvim")

@@ -62,8 +62,9 @@
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "multicursor.nvim": {
-      "rev": "704b99f10a72cc05d370cfeb294ff83412a8ab55",
-      "src": "https://github.com/jake-stewart/multicursor.nvim"
+      "rev": "0d23a6e49cc2bd43566015147b12e204552dc705",
+      "src": "https://github.com/jake-stewart/multicursor.nvim",
+      "version": "'native'"
     },
     "nvim-autopairs": {
       "rev": "59bce2eef357189c3305e25bc6dd2d138c1683f5",
