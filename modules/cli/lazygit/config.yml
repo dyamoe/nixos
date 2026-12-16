@@ -6,8 +6,7 @@ update:
 
 git:
   overrideGpg: true
-  log:
-    order: default
+  log: {}
   diffRenderers:
     - colorArg: always
       command: delta --paging=never
