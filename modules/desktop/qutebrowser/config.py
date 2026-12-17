@@ -25,6 +25,8 @@ search_page = "https://kagi.com"
 c.url.start_pages = [search_page]
 c.url.default_page = search_page
 
+c.url.auto_search = "schemeless"
+
 c.url.searchengines = {
     "DEFAULT": "https://kagi.com/search?q={}",
     ":k": "https://kagi.com/search?q={}",
@@ -141,6 +143,9 @@ config.bind(";V", "hint links spawn mpv {hint-url}")
 
 config.bind("<Ctrl-O>", "back")
 config.bind("<Ctrl-I>", "forward")
+
+config.bind("o", "cmd-set-text -s :open -t")
+config.bind("O", "cmd-set-text -s :open")
 
 config.bind("H", "history")
 config.bind("<Ctrl-H>", "history -t")
