@@ -1,9 +1,11 @@
 {
   pkgs,
+  lib,
   flake,
   my,
   ...
 }: let
+  inherit (lib) getExe;
   inherit (my.lib) symlinks;
 
   thirdPartyScripts = {
@@ -61,6 +63,13 @@ in {
         (mkdir-readwrite (noescape "~/Pictures"))
 
         ## integrations:
+
+        # used in ./config.py for private sessions:
+        (jail-to-host-channel "kagitoken"
+          # bash
+          ''
+            timeout 60 ${getExe pkgs.rbw} get kagi --field session_token 2>/dev/null || true
+          '')
 
         # mpv:
         (jail-to-host-channel "mpv"

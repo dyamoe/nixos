@@ -1,5 +1,7 @@
 # pyright: basic
 
+import subprocess
+
 config = config  # noqa: F821 # pyright: ignore[reportUndefinedVariable]
 c = c  # noqa: F821 # pyright: ignore[reportUndefinedVariable]
 
@@ -18,12 +20,14 @@ c.qt.force_software_rendering = "none"
 
 c.content.site_specific_quirks.skip = ["ua-google"]
 
-default_search_url = (
-    "https://www.startpage.com/sp/search?segment=startpage.apex.desktop"
-)
+
+search_page = "https://kagi.com"
+c.url.start_pages = [search_page]
+c.url.default_page = search_page
 
 c.url.searchengines = {
-    "DEFAULT": default_search_url + "&q={}",
+    "DEFAULT": "https://kagi.com/search?q={}",
+    ":k": "https://kagi.com/search?q={}",
     ":s": "https://www.startpage.com/sp/search?segment=startpage.apex.desktop&q={}",
     ":g": "https://google.com/search?q={}",
     ":d": "https://www.deepl.com/en/translator#en/ru/{}",
@@ -35,8 +39,25 @@ c.url.searchengines = {
     ":ghc": "https://github.com/search?q={}&type=code",
     ":yt": "https://www.youtube.com/results?search_query={}",
 }
-c.url.start_pages = [default_search_url]
-c.url.default_page = default_search_url
+
+
+def kagi_session_token() -> str | None:
+    try:
+        return subprocess.run(
+            # `kagitoken` is defined in ./default.nix:
+            ["kagitoken"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+if token := kagi_session_token():
+    c.url.searchengines[":kp"] = f"https://kagi.com/search?token={token}&q={{}}"
+    config.bind("wk", "cmd-set-text -s :open --private :kp")
+
 
 c.spellcheck.languages = ["en-US", "ru-RU"]
 
