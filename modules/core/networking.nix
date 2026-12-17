@@ -9,6 +9,7 @@ in {
   networking.networkmanager = {
     enable = true;
     dns = mkForce "none";
+    settings.main.systemd-resolved = false;
   };
 
   services.avahi = {
