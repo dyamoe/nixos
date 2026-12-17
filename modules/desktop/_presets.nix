@@ -39,7 +39,7 @@
     ./qbittorrent.nix
     ./teamspeak-client.nix
     ./telegram.nix
-    ./tty.nix
+    ./console.nix
     ./xdg-open.nix
   ];
 }
