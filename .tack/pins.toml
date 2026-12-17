@@ -34,8 +34,8 @@ exclude_follow = ["nixpkgs"]
 [inputs.spicetify-nix]
 url = "github:Gerg-L/spicetify-nix"
 
-[inputs.discord-phoenix]
-url = "tangled:neoney.tngl.sh/discord-phoenix-nix"
+[inputs.nixcord]
+url = "github:4evy/nixcord"
 
 [inputs.sls-steam]
 url = "github:AceSLS/SLSsteam"

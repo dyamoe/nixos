@@ -1,25 +1,17 @@
 {
   "$declared": {
-    "discord-phoenix": "git+https://tangled.org/neoney.tngl.sh/discord-phoenix-nix",
     "git-hooks": "github:cachix/git-hooks.nix",
     "hjem": "github:feel-co/hjem",
     "jail-nix": "git+https://codeberg.org/alexdavid/jail.nix",
     "linuwux": "https://github.com/brcly/linuwux-runtime/releases/download/{tag}/LinUwUx.so",
     "nix-cachyos-kernel": "github:xddxdd/nix-cachyos-kernel/release",
+    "nixcord": "github:4evy/nixcord",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "nixpkgs-qt6-10": "github:nixos/nixpkgs/490a861fd99d76cfb6f86076c40a04bd07783628",
     "nur": "github:nix-community/NUR",
     "sls-steam": "github:AceSLS/SLSsteam",
     "sofka": "github:nklmilojevic/sofka",
     "spicetify-nix": "github:Gerg-L/spicetify-nix"
-  },
-  "discord-phoenix": {
-    "type": "git",
-    "url": "https://tangled.org/neoney.tngl.sh/discord-phoenix-nix",
-    "ref": "HEAD",
-    "rev": "0075344a216f16121779a777b4cad22ae1761a85",
-    "narHash": "sha256-luWkZtwashhXcWDIEPF+jpX482sS9sfbQohuu2o//Tk=",
-    "lastModified": 1797321924
   },
   "flake-compat": {
     "type": "github",
@@ -78,6 +70,15 @@
     "rev": "ef252b803892b710437c177723b7d55e134e83f6",
     "narHash": "sha256-9NCluawn4es9eFO+CIUGe+A9UY73L8hKDCsrIzR1sFk=",
     "lastModified": 1797341904,
+    "public": true
+  },
+  "nixcord": {
+    "type": "github",
+    "owner": "4evy",
+    "repo": "nixcord",
+    "rev": "9eb080ac1cebea6cbc8faa1965d190dd396d8247",
+    "narHash": "sha256-CsWpUp5YSoPNrMblYPgakZ+nZFzrQsijPdLFCa3EKD8=",
+    "lastModified": 1797480628,
     "public": true
   },
   "nixpkgs": {

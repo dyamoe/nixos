@@ -39,3 +39,17 @@
     --scrollbar-auto-scrollbar-color-thumb: #32364e;
     --scrollbar-thin-thumb: #32364e;
 }
+
+/* dumb sunbird css parser doesn't allow commas */
+
+div {
+    border-radius: 0;
+}
+
+span {
+    border-radius: 0;
+}
+
+#root::box {
+    border-radius: 0;
+}
