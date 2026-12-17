@@ -5,6 +5,7 @@
   default = [
     ./chromium
     ./discord
+    ./greetd
     ./gtk
     ./imv
     ./jellyfin-mpv-shim
@@ -33,12 +34,12 @@
     ./fonts.nix
     ./icons.nix
     ./lxqt-polkit.nix
-    ./ly.nix
     ./mongodb-compass.nix
     ./pinentry.nix
     ./qbittorrent.nix
     ./teamspeak-client.nix
     ./telegram.nix
+    ./tty.nix
     ./xdg-open.nix
   ];
 }

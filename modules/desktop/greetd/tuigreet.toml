@@ -1,0 +1,28 @@
+[display]
+show_time = true
+
+[remember]
+username = true
+session = true
+
+[secret]
+mode = "characters"
+characters = "*"
+
+[keybindings]
+sessions = 3
+background = 4
+power = 5
+
+# named colors map onto the console palette set in ../tty.nix
+[theme]
+container = "black"
+border = "darkgray"
+title = "blue"
+greet = "gray"
+text = "white"
+time = "white"
+prompt = "blue"
+input = "white"
+action = "darkgray"
+button = "magenta"
